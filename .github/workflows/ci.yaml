@@ -29,7 +29,7 @@ jobs:
       contents: read
       pull-requests: write
       checks: write
-    uses: telekom/controlplane/.github/workflows/component-build.yaml@fb4339b77133b8fa10240586b089e2d502d6ab17
+    uses: telekom/controlplane/.github/workflows/component-build.yaml@f8846963dfa250dc99ef35ac54318ba65e0912cc
     with:
       name: gitctl
       module: .
@@ -43,7 +43,7 @@ jobs:
     permissions:
       contents: read
       packages: write
-    uses: telekom/controlplane/.github/workflows/component-package-build.yaml@fb4339b77133b8fa10240586b089e2d502d6ab17
+    uses: telekom/controlplane/.github/workflows/component-package-build.yaml@f8846963dfa250dc99ef35ac54318ba65e0912cc
     with:
       name: gitctl
       module: .
